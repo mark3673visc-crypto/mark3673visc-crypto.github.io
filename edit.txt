@@ -1,0 +1,27 @@
+You're on the right page and the account is already correct (mark3673visc-crypto). Fill it in from top to bottom:
+
+1. Token name: type portfolio editor (any name works).
+
+2. Description: leave it empty.
+
+3. Resource owner: leave it as mark3673visc-crypto.
+
+4. Expiration: it says 30 days now, which means making a new token every month. Click it and pick 1 year or No expiration. Shorter is safer, but longer is more convenient.
+
+5. Repository access: choose Only select repositories.
+
+A Select repositories dropdown appears below it.
+Click it and choose mark3673visc-crypto.github.io.
+6. Permissions: after step 5, a Repositories section appears here.
+
+Click + Add permissions in the Repositories box, not the Account box.
+Find Contents and tick it.
+Next to Contents, change the access from Read-only to Read and write.
+"Metadata: Read-only" gets added automatically. That's normal.
+7. Click Generate token at the bottom, then confirm if GitHub asks.
+
+8. Copy the token right away. It starts with github_pat_..., and GitHub only shows it once.
+
+9. Go back to the portfolio site, click the circle, enter changeport, paste the token in the box, and click Connect.
+
+Treat the token like a password: don't send it to anyone or post it anywhere. If you get stuck on step 5 or 6, send me a screenshot.
