@@ -131,6 +131,7 @@
       brand: { main: ownText(brand), suffix: T(q(brand, ".muted")) },
       hero: {
         eyebrow: T(q(doc, ".hero .eyebrow")),
+        name: T(q(doc, ".hero__name")),
         headline: readAccent(q(doc, ".hero h1")),
         lede: T(q(doc, ".hero .lede")),
         stats: qa(doc, ".stats li").map(function (li) {
@@ -215,6 +216,7 @@
 
     // Hero
     set(".hero .eyebrow", function (n) { n.innerHTML = '<span class="dot"></span> ' + esc(m.hero.eyebrow); });
+    set(".hero__name", function (n) { n.textContent = m.hero.name; });
     set(".hero h1", function (n) { n.innerHTML = accentHTML(m.hero.headline); });
     set(".hero .lede", function (n) { n.textContent = m.hero.lede; });
     set(".stats", function (n) {
@@ -642,14 +644,16 @@
       field("Search description", m.meta, "description", { rows: 3 }),
       field("Link preview text", m.meta, "share", { rows: 2, hint: "Shown when the link is shared on LinkedIn, WhatsApp, etc." })));
     p.appendChild(group("Logo (top left)",
-      row(field("Name", m.brand, "main", { half: true }), field("Grey ending", m.brand, "suffix", { half: true }))));
+      row(field("Name", m.brand, "main", { half: true }), field("Grey ending (optional)", m.brand, "suffix", { half: true }))));
     p.appendChild(group("Footer",
       field("Name after ©", m.footer, "name", { hint: "The year updates automatically." })));
   }
 
   function renderHero(p, m) {
     p.appendChild(group("Intro",
-      field("Line above the headline", m.hero, "eyebrow"),
+      field("Line above the name", m.hero, "eyebrow"),
+      field("Big name", m.hero, "name"),
+      h("p", { class: "pe-label" }, "Headline (under the name)"),
       accentFields(m.hero.headline),
       field("Intro paragraph", m.hero, "lede", { rows: 5 })));
     p.appendChild(group("Numbers",
