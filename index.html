@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mark Lenin Viscaino · Senior AI Engineer</title>
+  <meta name="description" content="Mark Lenin Viscaino: Senior AI Engineer building reliable, auditable LLM workflows with Python, RAG, agentic AI and workflow automation." />
+  <meta property="og:title" content="Mark Lenin Viscaino · Senior AI Engineer" />
+  <meta property="og:description" content="I turn complex operational procedures into reliable, auditable LLM workflows." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <div class="wrap nav__inner">
+      <a class="nav__brand" href="#top" aria-label="Back to top">
+        <span class="mono accent">&gt;_</span> mark<span class="muted">.lenin</span>
+      </a>
+      <nav aria-label="Main">
+        <ul class="nav__links">
+          <li><a href="#work">Work</a></li>
+          <li><a href="#approach">Approach</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#skills">Skills</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn--small" href="#contact">Contact</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="wrap hero__grid">
+        <div class="hero__text">
+          <p class="eyebrow mono"><span class="dot"></span> Senior AI Engineer · Angeles City, PH · Remote</p>
+          <h1>I turn complex operations into <span class="accent">reliable, auditable</span> LLM workflows.</h1>
+          <p class="lede">
+            I'm Mark Lenin Viscaino, a software engineer with 9+ years across backend systems, cloud services and
+            enterprise data platforms. Today I build document-grounded retrieval, structured extraction, agent tool
+            integrations and evaluation pipelines that hold up in production.
+          </p>
+          <div class="hero__cta">
+            <a class="btn" href="#work">View selected work</a>
+            <a class="btn btn--ghost" href="assets/Mark_Lenin_Viscaino_Resume.pdf" target="_blank" rel="noopener">Download résumé</a>
+          </div>
+          <ul class="stats">
+            <li><strong>9+</strong><span>years engineering</span></li>
+            <li><strong>4</strong><span>companies, US &amp; PH</span></li>
+            <li><strong>12+</strong><span>third-party integrations</span></li>
+          </ul>
+        </div>
+
+        <figure class="runlog" aria-label="Illustration of an AI workflow run">
+          <div class="runlog__bar">
+            <span class="runlog__lights"><i></i><i></i><i></i></span>
+            <span class="mono">workflow · invoice_reconciliation</span>
+          </div>
+          <ol class="runlog__body mono" id="runlog">
+            <li data-status="ok"><b>parse</b><span>invoice.pdf · 14 pages</span></li>
+            <li data-status="ok"><b>retrieve</b><span>6 policy chunks · pgvector</span></li>
+            <li data-status="ok"><b>extract</b><span>JSON Schema ✓ valid</span></li>
+            <li data-status="warn"><b>validate</b><span>1 exception → routed</span></li>
+            <li data-status="ok"><b>review</b><span>approved by reviewer</span></li>
+            <li data-status="ok"><b>output</b><span>record updated · audit logged</span></li>
+          </ol>
+          <figcaption class="runlog__foot mono"><span class="muted">illustrative run</span><span id="runlog-status" class="accent">● running</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section class="section" id="work">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="eyebrow mono">01 / Selected work</p>
+          <h2>Systems I've built</h2>
+          <p class="section__sub">Production work for employers, described at the level of detail I can share publicly.</p>
+        </header>
+
+        <div class="cases">
+          <article class="case">
+            <div class="case__meta mono"><span class="tag tag--accent">AI · LLM</span><span>Callback · 2024–now</span></div>
+            <h3>AI workflow automation platform</h3>
+            <p class="case__problem">Enterprise teams run complex procedures (classification, reconciliation, exception handling) that are too nuanced for rules alone and too risky to hand to an unchecked model.</p>
+            <ul class="case__list">
+              <li>Built multi-stage AI workflows that translate customer "Blueprints" into executable steps: classify, extract, reconcile, validate, route exceptions, generate output.</li>
+              <li>Document-grounded retrieval with parsing, embeddings and <code>pgvector</code>, keeping customer indexes inside PostgreSQL so the data-access perimeter doesn't grow.</li>
+              <li>Structured extraction contracts with JSON Schema validation and repair retries, so malformed model output never reaches downstream steps.</li>
+              <li>Agent tool calls into internal APIs and systems like SAP and Salesforce, with business rules and state changes kept in deterministic backend services.</li>
+              <li>Evaluation datasets and regression checks per Blueprint, plus human review interfaces that link every correction to workflow version and history.</li>
+            </ul>
+            <p class="case__stack mono">Python · FastAPI · PostgreSQL · pgvector · LangChain · n8n · React · TypeScript · AWS</p>
+          </article>
+
+          <article class="case">
+            <div class="case__meta mono"><span class="tag">Event-driven</span><span>Upstack Data · 2023–24</span></div>
+            <h3>Server-side tracking &amp; identity platform</h3>
+            <p class="case__problem">Shopify merchants needed accurate conversion data across ad and marketing platforms, without double-counting events or leaking customer data.</p>
+            <ul class="case__list">
+              <li>Node.js/TypeScript ingestion services for storefront and checkout events: views, carts, purchases, refunds, customer updates.</li>
+              <li>Connectors for more than a dozen destinations (Meta Conversions API, Pinterest, Klaviyo and more), normalized into one internal event model.</li>
+              <li>Shared event IDs, deduplication and idempotent processing so retries never distort attribution; SHA-256 hashing for customer identifiers.</li>
+              <li>Ingestion, transformation and delivery split across Lambda, SQS, SNS and EventBridge to isolate failures from external APIs.</li>
+            </ul>
+            <p class="case__stack mono">TypeScript · Node.js · PostgreSQL · DynamoDB · Lambda · API Gateway · SQS · SNS · EventBridge</p>
+          </article>
+
+          <article class="case">
+            <div class="case__meta mono"><span class="tag">Data platform</span><span>Accenture · 2020–22</span></div>
+            <h3>Banking integration &amp; data modernization</h3>
+            <p class="case__problem">A Philippine bank relied on recurring spreadsheet-driven checks and legacy batch jobs for transaction and reconciliation work.</p>
+            <ul class="case__list">
+              <li>Python / Django REST Framework services with validation, authentication, authorization and reusable business logic.</li>
+              <li>Pandas and PySpark pipelines for files, APIs and relational data, with enrichment and exception handling built in.</li>
+              <li>Replaced manual spreadsheet checks with scheduled reconciliation and reporting, making discrepancies easy to investigate.</li>
+              <li>Moved selected batch workloads to Lambda, API Gateway, S3 and RDS; maintained Docker, Terraform and Jenkins CI/CD.</li>
+            </ul>
+            <p class="case__stack mono">Python · Django REST · PostgreSQL · Oracle · Pandas · PySpark · AWS · Terraform · Jenkins</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- APPROACH -->
+    <section class="section section--alt" id="approach">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="eyebrow mono">02 / Approach</p>
+          <h2>How I make LLM systems dependable</h2>
+        </header>
+        <ol class="principles">
+          <li>
+            <span class="principles__n mono">01</span>
+            <h3>Ground it in sources</h3>
+            <p>Answers come from retrieved documents and records, with metadata filtering and source grounding, not from the model's memory.</p>
+          </li>
+          <li>
+            <span class="principles__n mono">02</span>
+            <h3>Contract every output</h3>
+            <p>Structured outputs validated against JSON Schema, with repair retries and confidence thresholds before anything moves downstream.</p>
+          </li>
+          <li>
+            <span class="principles__n mono">03</span>
+            <h3>Keep state deterministic</h3>
+            <p>Models decide; backend services act. Business rules, record updates and side effects live in idempotent, testable code.</p>
+          </li>
+          <li>
+            <span class="principles__n mono">04</span>
+            <h3>Evaluate before release</h3>
+            <p>Golden datasets, prompt versioning and regression checks compare every prompt or model change before it ships.</p>
+          </li>
+          <li>
+            <span class="principles__n mono">05</span>
+            <h3>Humans in the loop</h3>
+            <p>Uncertain results go to reviewers. Every approval and correction is traceable to a workflow version and its execution history.</p>
+          </li>
+          <li>
+            <span class="principles__n mono">06</span>
+            <h3>Observe in production</h3>
+            <p>Structured logs, tracing and CloudWatch metrics, with retries and timeouts designed in, so failures are visible and recoverable.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section" id="experience">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="eyebrow mono">03 / Experience</p>
+          <h2>Where I've worked</h2>
+        </header>
+        <ol class="timeline">
+          <li class="timeline__item">
+            <div class="timeline__when mono">Dec 2024 — Present</div>
+            <div class="timeline__what">
+              <h3>Senior AI Engineer <span class="muted">· Callback</span></h3>
+              <p class="timeline__where mono">Remote (US)</p>
+              <p>AI-native enterprise operations and workflow automation. Multi-stage LLM workflows, RAG with pgvector, n8n automation, evaluation, human review, and technical mentoring.</p>
+            </div>
+          </li>
+          <li class="timeline__item">
+            <div class="timeline__when mono">Jan 2023 — Nov 2024</div>
+            <div class="timeline__what">
+              <h3>Software Engineer <span class="muted">· Upstack Data</span></h3>
+              <p class="timeline__where mono">Remote (US)</p>
+              <p>Server-side tracking, customer identity and marketing data platform. Event-driven services on AWS and integrations with a dozen-plus marketing platforms.</p>
+            </div>
+          </li>
+          <li class="timeline__item">
+            <div class="timeline__when mono">Jan 2020 — Dec 2022</div>
+            <div class="timeline__what">
+              <h3>Software Engineer <span class="muted">· Accenture</span></h3>
+              <p class="timeline__where mono">Remote</p>
+              <p>Enterprise application integration and cloud data modernization for a Philippine bank. Django REST services, PySpark pipelines, AWS, Terraform and CI/CD.</p>
+            </div>
+          </li>
+          <li class="timeline__item">
+            <div class="timeline__when mono">Oct 2017 — Dec 2019</div>
+            <div class="timeline__what">
+              <h3>Software Developer <span class="muted">· Orange &amp; Bronze Software Labs</span></h3>
+              <p class="timeline__where mono">Philippines</p>
+              <p>Enterprise web applications and workflow systems. React/Redux front ends, Node.js and Java/Spring APIs, test-driven development and Extreme Programming.</p>
+            </div>
+          </li>
+          <li class="timeline__item timeline__item--edu">
+            <div class="timeline__when mono">2013 — 2017</div>
+            <div class="timeline__what">
+              <h3>B.S. Computer Science <span class="muted">· De La Salle University</span></h3>
+              <p class="timeline__where mono">Software Technology</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section section--alt" id="skills">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="eyebrow mono">04 / Skills</p>
+          <h2>Toolkit</h2>
+        </header>
+        <div class="skills">
+          <div class="skills__group skills__group--feature">
+            <h3>AI &amp; LLM engineering</h3>
+            <ul class="chips"><li>LangChain</li><li>Amazon Bedrock</li><li>Anthropic Claude</li><li>Agentic workflows</li><li>Tool calling</li><li>Prompt engineering</li><li>Structured outputs</li><li>JSON Schema</li><li>Model routing</li></ul>
+          </div>
+          <div class="skills__group skills__group--feature">
+            <h3>RAG &amp; document intelligence</h3>
+            <ul class="chips"><li>Embeddings</li><li>pgvector</li><li>Vector search</li><li>Document parsing</li><li>Chunking</li><li>Metadata filtering</li><li>Source grounding</li></ul>
+          </div>
+          <div class="skills__group skills__group--feature">
+            <h3>Evaluation &amp; reliability</h3>
+            <ul class="chips"><li>Golden datasets</li><li>Prompt versioning</li><li>Regression testing</li><li>Confidence thresholds</li><li>Guardrails</li><li>Human-in-the-loop</li><li>Audit trails</li><li>Inference cost optimization</li></ul>
+          </div>
+          <div class="skills__group">
+            <h3>Languages</h3>
+            <ul class="chips"><li>Python</li><li>TypeScript</li><li>JavaScript</li><li>SQL</li><li>Java</li></ul>
+          </div>
+          <div class="skills__group">
+            <h3>Backend &amp; architecture</h3>
+            <ul class="chips"><li>FastAPI</li><li>Django REST</li><li>Node.js</li><li>Express</li><li>n8n</li><li>REST &amp; webhooks</li><li>Event-driven</li><li>Microservices</li><li>Idempotency</li></ul>
+          </div>
+          <div class="skills__group">
+            <h3>Data &amp; storage</h3>
+            <ul class="chips"><li>PostgreSQL</li><li>DynamoDB</li><li>Oracle</li><li>Pandas</li><li>PySpark</li><li>ETL</li><li>Data migration</li></ul>
+          </div>
+          <div class="skills__group">
+            <h3>AWS &amp; DevOps</h3>
+            <ul class="chips"><li>Lambda</li><li>API Gateway</li><li>S3</li><li>RDS</li><li>SQS / SNS</li><li>EventBridge</li><li>CloudWatch</li><li>Docker</li><li>Terraform</li><li>Jenkins</li><li>CI/CD</li></ul>
+          </div>
+          <div class="skills__group">
+            <h3>Testing &amp; frontend</h3>
+            <ul class="chips"><li>pytest</li><li>Jest</li><li>TDD</li><li>Integration testing</li><li>Tracing</li><li>React</li><li>Redux</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+      <div class="wrap contact__inner">
+        <p class="eyebrow mono">05 / Contact</p>
+        <h2>Building something with LLMs that has to <span class="accent">actually work</span>?</h2>
+        <p class="lede">I'm open to senior AI engineering roles and projects. The fastest way to reach me is email.</p>
+        <div class="contact__links">
+          <a class="btn" href="mailto:mark3673visc@gmail.com">mark3673visc@gmail.com</a>
+          <a class="btn btn--ghost" href="https://www.linkedin.com/in/mark-lenin" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn btn--ghost" href="https://github.com/mark3673visc-crypto" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn btn--ghost" href="assets/Mark_Lenin_Viscaino_Resume.pdf" target="_blank" rel="noopener">Résumé (PDF)</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner mono">
+      <span>© <span id="year">2026</span> Mark Lenin Viscaino</span>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
