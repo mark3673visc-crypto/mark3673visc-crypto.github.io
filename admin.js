@@ -668,19 +668,6 @@
             field("Label", s, "label", { half: true, placeholder: "years engineering", onchange: refresh }));
         }
       })));
-    p.appendChild(group("Workflow card (right side)",
-      field("Card title", m.runlog, "title"),
-      list(m.runlog.steps, {
-        add: "Add step",
-        title: function (s) { return s.name; },
-        create: function () { return { name: "", detail: "", warn: false }; },
-        render: function (s, refresh) {
-          return [
-            row(field("Step", s, "name", { half: true, onchange: refresh }), field("Detail", s, "detail", { half: true })),
-            check("Show as warning (orange)", s, "warn")
-          ];
-        }
-      })));
   }
 
   function renderWork(p, m) {

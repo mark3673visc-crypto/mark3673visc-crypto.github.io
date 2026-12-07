@@ -453,3 +453,7 @@ code { background: rgba(255, 255, 255, .08); border-color: var(--line); }
 .btn--ghost { border-color: rgba(255, 255, 255, .35); background: rgba(6, 10, 16, .25); }
 .btn--ghost:hover { background: rgba(6, 10, 16, .5); border-color: #5eead4; }
 .hero__grid { z-index: 1; }
+
+/* Hero is a single column (no workflow card) */
+.hero__grid { grid-template-columns: 1fr; }
+.hero__text { max-width: 780px; }
