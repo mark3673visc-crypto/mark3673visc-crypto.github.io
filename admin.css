@@ -1,11 +1,11 @@
 /* ---------- Hidden editor trigger (hero, top right) ---------- */
 .pe-trigger {
   position: absolute;
-  top: 28px;
-  right: 56px;
+  top: 8px;
+  right: 16px;
   z-index: 2;
-  width: 64px;
-  height: 64px;
+  width: 160px;
+  height: 160px;
   padding: 0;
   border: 1px solid transparent;
   border-radius: 50%;
@@ -18,7 +18,7 @@
   border-color: transparent; background: transparent; outline: none; box-shadow: none;
 }
 @media (max-width: 720px) {
-  .pe-trigger { top: 12px; right: 12px; width: 48px; height: 48px; }
+  .pe-trigger { top: 4px; right: 4px; width: 80px; height: 80px; }
 }
 
 /* ---------- Overlay & cards ---------- */
